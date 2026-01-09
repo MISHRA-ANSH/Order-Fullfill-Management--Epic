@@ -1,0 +1,65 @@
+.view-order-form { animation: fadeIn 0.3s ease; }
+
+.view-header {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: 25px;
+}
+
+.back-link-btn {
+  background: none; border: none; display: flex; align-items: center; gap: 8px;
+  color: #64748b; font-weight: 600; cursor: pointer;
+}
+
+.id-badge {
+  background: #f1f5f9; padding: 6px 15px; border-radius: 20px;
+  font-size: 0.8rem; font-weight: 700; color: #475569;
+}
+
+.form-card-section {
+  background: white; border-radius: 15px; padding: 25px;
+  border: 1px solid #e2e8f0; margin-bottom: 20px;
+}
+
+.section-heading {
+  display: flex; align-items: center; gap: 10px;
+  margin-bottom: 20px; color: #334155; font-size: 1rem;
+}
+
+.form-read-only-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 20px;
+}
+
+.read-field label { display: block; font-size: 0.75rem; color: #94a3b8; font-weight: 700; margin-bottom: 6px; }
+
+.input-mimic {
+  padding: 12px 15px; background: #f8fafc; border-radius: 10px;
+  border: 1px solid #f1f5f9; color: #1e293b; font-weight: 500;
+}
+
+.status-text.created { color: #0ea5e9; font-weight: bold; }
+
+/* Items List */
+.order-item-detail-row {
+  display: flex; align-items: center; gap: 15px; padding: 15px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.p-img-box img { width: 55px; height: 55px; border-radius: 12px; object-fit: cover; }
+.p-details { flex: 1; }
+.p-title { display: block; font-weight: 700; color: #0f172a; }
+.p-subtext { font-size: 0.8rem; color: #64748b; }
+.p-price-total { font-weight: 800; color: #0ea5e9; font-size: 1.1rem; }
+
+/* Actions */
+.form-footer-actions {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 20px; background: #f8fafc; border-radius: 15px;
+}
+
+.workflow-btn {
+  background: #0ea5e9; color: white; border: none; padding: 12px 25px;
+  border-radius: 10px; font-weight: 700; cursor: pointer; display: flex; align-items: center; gap: 10px;
+  box-shadow: 0 4px 6px rgba(14, 165, 233, 0.3);
+}
+
+.workflow-btn:hover { background: #0284c7; }

@@ -1,0 +1,115 @@
+.sidebar {
+  width: 260px;
+  background-color: #1e293b;
+  color: #f8fafc;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  left: 0;
+  top: 0;
+  box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+}
+
+.sidebar-header {
+  padding: 25px;
+  border-bottom: 1px solid #334155;
+}
+
+.brand-logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #38bdf8;
+  margin: 0;
+}
+
+.sidebar-nav {
+  flex: 1;
+  padding: 20px 0;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  padding: 20px 25px;
+  gap: 16px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  border-left: 4px solid transparent;
+  color: #94a3b8;
+}
+
+.nav-item:hover {
+  background-color: #334155;
+  color: white;
+}
+
+.nav-item.active {
+  background-color: #334155;
+  color: #38bdf8;
+  border-left: 4px solid #38bdf8;
+}
+
+.nav-icon {
+  display: flex;
+  align-items: center;
+}
+
+.sidebar-footer {
+  padding-bottom: 20px;
+  border-top: 1px solid #334155;
+}
+
+.logout {
+  color: #f87171;
+  margin-top: 10px;
+}
+
+.logout:hover {
+  background-color: #450a0a;
+  color: #fca5a5;
+}
+/* src/components/Sidebar.css partial update */
+.sidebar {
+  width: 260px;
+  height: 100vh;
+  position: fixed; /* Taaki scroll karne par sidebar wahin rahe */
+  left: 0;
+  top: 0;
+  z-index: 1000;
+  background-color: #1e293b;
+}
+.sidebar {
+  width: 260px;
+  background-color: #1e293b;
+  color: #f8fafc;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: fixed; /* Fixes sidebar to the left */
+  left: 0;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 4px 0 10px rgba(0,0,0,0.1);
+}
+
+.sidebar-nav {
+  flex: 1;
+  padding: 20px 0;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  padding: 20px 25px;
+  gap: 16px;
+  cursor: pointer;
+  color: #94a3b8;
+  transition: 0.3s;
+}
+
+.nav-item.active {
+  background-color: #334155;
+  color: #38bdf8;
+  border-left: 4px solid #38bdf8;
+}

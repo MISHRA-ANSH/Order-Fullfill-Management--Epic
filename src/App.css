@@ -1,0 +1,148 @@
+:root {
+  --bg-light-blue: #f0f9ff;
+  --text-dark: #1e293b;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-light-blue);
+  color: var(--text-dark);
+}
+
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.content-viewport {
+  padding: 30px;
+  /* Navbar ki height ke niche se start ho isliye */
+  margin-top: 10px; 
+}
+
+.page-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+/* Theme classes */
+body.dark-theme {
+  background-color: #020617;
+  color: #f8fafc;
+}
+/* src/App.css */
+.app-container {
+  display: flex;
+  min-height: 100vh;
+  width: 100vw;
+  overflow-x: hidden;
+  background-color: #f0f9ff; /* Light bluish background */
+}
+
+.main-content {
+  flex: 1;
+  margin-left: 260px; /* Sidebar ki fixed width jitni jagah chhodo */
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+}
+
+.content-body {
+  padding: 30px;
+  flex: 1;
+}
+
+.temp-card {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  min-height: 80vh; /* Card poore page par dikhega */
+}
+.app-container {
+  display: flex;
+  width: 100vw;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+  margin-left: 260px; /* Sidebar ke liye jagah chhodi */
+  padding-top: 70px; /* Navbar ke niche se content shuru ho */
+  background-color: #f0f9ff; /* Pure app ka background light bluish */
+  min-height: 100vh;
+}
+
+.content-body {
+  padding: 30px;
+}
+
+.temp-card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  min-height: 80vh;
+}
+/* src/App.css */
+
+/* Resetting margins and padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f0f9ff; /* Standard Light Bluish */
+  overflow-x: hidden;
+}
+
+.app-layout {
+  display: flex;
+  width: 100vw;
+  min-height: 100vh;
+}
+
+.main-area {
+  flex: 1;
+  margin-left: 260px; /* Sidebar ki jagah reserve karein */
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  transition: all 0.3s ease;
+}
+
+.content-viewport {
+  padding: 30px;
+  margin-top: 70px; /* Navbar ke niche se content shuru ho */
+  background-color: #f0f9ff;
+  flex: 1;
+}
+
+.page-card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  min-height: calc(100vh - 150px); /* Full height card */
+}
+
+/* Scrollbar styling for a cleaner look */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 10px;
+}
